@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the preprint below."
+title: "Testing Rounded Soil Geochemical Summaries with Sharp Variance Bounds"
+version: "R11"
+authors:
+  - family-names: "Mladenovski"
+    given-names: "Toni"
+    orcid: "https://orcid.org/0009-0009-8343-662X"
+  - family-names: "Mladenski"
+    given-names: "Mihail"
+license: CC-BY-NC-SA-4.0
+url: "https://github.com/eit-orbitos/rounded-soil-variance"
+preferred-citation:
+  type: unpublished
+  title: "Testing Rounded Soil Geochemical Summaries with Sharp Variance Bounds"
+  authors:
+    - family-names: "Mladenovski"
+      given-names: "Toni"
+      orcid: "https://orcid.org/0009-0009-8343-662X"
+    - family-names: "Mladenski"
+      given-names: "Mihail"
+  year: 2026
+  version: "R11"
+  notes: "Author preprint"
+  url: "https://github.com/eit-orbitos/rounded-soil-variance"

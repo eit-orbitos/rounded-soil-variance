@@ -1,0 +1,29 @@
+{
+  "title": "Testing Rounded Soil Geochemical Summaries with Sharp Variance Bounds",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "R11",
+  "description": "<p>Can rounded means and standard deviations from different tables describe the same soil samples? This preprint derives a sharp variance bound when group labels are missing and tests the additional constraints imposed by known sample counts. It examines the Haihe River Basin in China, comparisons in Poland and Morocco, and transformed thorium summaries in North Macedonia. Each test is conditional on the sampling, rounding and statistical conventions specified in the paper.</p><p>Author preprint, version R11. The manuscript has not been peer reviewed.</p>",
+  "creators": [
+    {
+      "name": "Mladenovski, Toni",
+      "orcid": "0009-0009-8343-662X",
+      "affiliation": "Independent Researcher, Woodland Park, New Jersey, USA"
+    },
+    {
+      "name": "Mladenski, Mihail",
+      "affiliation": "Independent Researcher, Woodland Park, New Jersey, USA"
+    }
+  ],
+  "keywords": [
+    "soil geochemistry",
+    "summary statistics",
+    "interval arithmetic",
+    "mixture variance",
+    "data reconciliation",
+    "power means"
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "eng"
+}
