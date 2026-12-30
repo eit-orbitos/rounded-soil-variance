@@ -2,8 +2,8 @@
   "title": "Testing Rounded Soil Geochemical Summaries with Sharp Variance Bounds",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "R11",
-  "description": "<p>Can rounded means and standard deviations from different tables describe the same soil samples? This preprint derives a sharp variance bound when group labels are missing and tests the additional constraints imposed by known sample counts. It examines the Haihe River Basin in China, comparisons in Poland and Morocco, and transformed thorium summaries in North Macedonia. Each test is conditional on the sampling, rounding and statistical conventions specified in the paper.</p><p>Author preprint, version R11. The manuscript has not been peer reviewed.</p>",
+  "version": "2026.12.30",
+  "description": "<p>Can rounded land-use summaries describe archived soil measurements when sample labels are missing? We derive a sharp bound on variance and apply it to the Haihe River Basin. Under the reported group sizes and standard deviations, at least 73 of the 202 soil pH readings would have to change by more than 0.05 units. With two land uses unrestricted at a time, pooled counts rule out 250 of 252 cases. Copper and cadmium admit separate assignments in the remaining two cases. Keeping the May and August counts rules out all 252 cases. These tests are conditional on the stated sampling and rounding assumptions.</p><p>Author preprint, 30 December 2026. The manuscript has not been peer reviewed. The 30 pages include Appendices A–C.</p>",
   "creators": [
     {
       "name": "Mladenovski, Toni",
@@ -21,7 +21,10 @@
     "interval arithmetic",
     "mixture variance",
     "data reconciliation",
-    "power means"
+    "power means",
+    "soil pH",
+    "land use",
+    "sampling month"
   ],
   "license": "cc-by-nc-sa-4.0",
   "access_right": "open",

@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the preprint below."
 title: "Testing Rounded Soil Geochemical Summaries with Sharp Variance Bounds"
-version: "R11"
+version: "2026.12.30"
+date-released: "2026-12-30"
 authors:
   - family-names: "Mladenovski"
     given-names: "Toni"
@@ -20,6 +21,6 @@ preferred-citation:
     - family-names: "Mladenski"
       given-names: "Mihail"
   year: 2026
-  version: "R11"
-  notes: "Author preprint"
+  version: "2026.12.30"
+  notes: "Author preprint, 30 pages"
   url: "https://github.com/eit-orbitos/rounded-soil-variance"
